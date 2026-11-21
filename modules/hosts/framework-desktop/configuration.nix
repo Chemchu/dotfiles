@@ -41,7 +41,7 @@
       users.gus = {
         isNormalUser = true;
         description = "gus";
-        extraGroups = ["audio" "networkmanager" "wheel" "input" "wireshark" "adbusers"];
+        extraGroups = ["audio" "networkmanager" "wheel" "input" "wireshark" "adbusers" "docker"];
       };
     };
 
