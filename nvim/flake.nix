@@ -33,8 +33,8 @@
       };
     });
 
-    homeManagerModules.default = {
-      imports = [nvf.homeManagerModules.default];
+    homeModules.default = {
+      imports = [nvf.homeModules.default];
       programs.nvf = {
         enable = true;
         enableManpages = true;

@@ -1,3 +1,3 @@
 {inputs, ...}: {
-  imports = [inputs.nvim.homeManagerModules.default];
+  imports = [inputs.nvim.homeModules.default];
 }

@@ -208,15 +208,15 @@ actual flake and repo contents — see
 | Input | Source | Pinned |
 | --- | --- | --- |
 | devshell | github:numtide/devshell | default branch @ 9e29c63 |
-| flake-parts | github:hercules-ci/flake-parts | default branch @ ea2630b |
-| home-manager | github:nix-community/home-manager | default branch @ 9d7ba6b |
+| flake-parts | github:hercules-ci/flake-parts | default branch @ 63bf28d |
+| home-manager | github:nix-community/home-manager | default branch @ 0b24159 |
 | import-tree | github:vic/import-tree | default branch @ eb1b52e |
-| llama-cpp-src | github:PrismML-Eng/llama.cpp | default branch @ 3f035ba |
-| nixpkgs | github:nixos/nixpkgs | nixos-unstable @ d5cc683 |
+| llama-cpp-src | github:PrismML-Eng/llama.cpp | default branch @ cefef7c |
+| nixpkgs | github:nixos/nixpkgs | nixos-unstable @ a349d4b |
 | nvim | local path (`./nvim`) | - |
-| rust-overlay | github:oxalica/rust-overlay | default branch @ 2ff7d39 |
-| wrapper-modules | github:BirdeeHub/nix-wrapper-modules | default branch @ 0e23367 |
-| zen-browser | github:youwen5/zen-browser-flake | default branch @ ddf9a4d |
+| rust-overlay | github:oxalica/rust-overlay | default branch @ 4e81a34 |
+| wrapper-modules | github:BirdeeHub/nix-wrapper-modules | default branch @ 04fdf55 |
+| zen-browser | github:youwen5/zen-browser-flake | default branch @ a2f628a |
 <!-- readme-gen:inputs:end -->
 
 ### Home Manager modules
@@ -262,7 +262,7 @@ Every package actually resolved onto `gus`'s home-manager profile, straight from
 evaluating the flake — this list can't drift out of sync with reality:
 
 <!-- readme-gen:packages:start -->
-`alejandra`, `alsa-lib`, `arduino-cli`, `arduino-language-server`, `aseprite`, `bacon`, `bat`, `bind`, `blender`, `bottom`, `btop`, `bun`, `clang-wrapper`, `claude-code`, `cmake`, `devenv`, `direnv`, `discord`, `dnslookup`, `du-dust`, `dua`, `dysk`, `everforest-cursors`, `eza`, `fastfetch`, `fd`, `feh`, `ffmpeg`, `flyctl`, `fzf`, `gamescope`, `gcc-arm-embedded`, `ghostty`, `gnumake`, `heroic`, `htop`, `jq`, `libx11`, `libxcursor`, `libxi`, `libxkbcommon`, `libxrandr`, `lm-sensors`, `lmms`, `lsof`, `luarocks-packages-updater`, `mangohud`, `mpv-with-scripts`, `ncdu`, `nix-init`, `nix-output-monitor`, `nix-tree`, `nix-update`, `nix-zsh-completions`, `nixpkgs-review`, `nixpkgs-review-tmux`, `nmap`, `nodejs`, `nvf-reference-manpage`, `nvf-with-helpers`, `oh-my-zsh`, `opencode`, `openconnect`, `pavucontrol`, `pciutils`, `pkg-config-wrapper`, `procs`, `psmisc`, `python3`, `random-mouse`, `ripgrep`, `shaderc`, `shared-mime-info`, `spotify`, `sshfs-fuse`, `statix`, `steam`, `stlink`, `systemd-minimal-libs`, `tauri`, `tcpdump`, `thc-hydra`, `tlrc`, `unzip`, `uutils-coreutils`, `vim-plugins-updater`, `vulkan-loader`, `wayland`, `wl-clipboard`, `wrapped-obs-studio-32.2.2`, `yazi`, `zellij`, `zoxide`, `zsh`
+`alejandra`, `alsa-lib`, `arduino-cli`, `arduino-language-server`, `aseprite`, `bacon`, `bat`, `bind`, `blender`, `bottom`, `btop`, `bun`, `clang-wrapper`, `claude-code`, `cmake`, `devenv`, `direnv`, `discord`, `dnslookup`, `du-dust`, `dua`, `dysk`, `everforest-cursors`, `eza`, `fastfetch`, `fd`, `feh`, `ffmpeg`, `flyctl`, `fzf`, `gamescope`, `gcc-arm-embedded`, `ghostty`, `gnumake`, `heroic`, `htop`, `jq`, `libx11`, `libxcursor`, `libxi`, `libxkbcommon`, `libxrandr`, `lm-sensors`, `lmms`, `lsof`, `luarocks-packages-updater`, `mangohud`, `mpv-with-scripts`, `ncdu`, `nix-init`, `nix-output-monitor`, `nix-tree`, `nix-update`, `nix-zsh-completions`, `nixpkgs-review`, `nixpkgs-review-tmux`, `nmap`, `nodejs`, `nvf-reference-manpage`, `nvf-with-helpers`, `oh-my-zsh`, `opencode`, `openconnect`, `pavucontrol`, `pciutils`, `pkg-config-wrapper`, `procs`, `psmisc`, `python3`, `random-mouse`, `ripgrep`, `shaderc`, `shared-mime-info`, `spotify`, `sshfs-fuse`, `statix`, `steam`, `stlink`, `systemd-minimal-libs`, `tauri`, `tcpdump`, `thc-hydra`, `tlrc`, `unzip`, `uutils-coreutils`, `vim-plugins-updater`, `vulkan-loader`, `wayland`, `wl-clipboard`, `wrapped-obs-studio-33.0.3`, `yazi`, `zellij`, `zoxide`, `zsh`
 <!-- readme-gen:packages:end -->
 
 ---
