@@ -1,5 +1,6 @@
 {pkgs, ...}: {
   imports = [
+    ./blender
     ./ghostty
     ./dev
     ./direnv

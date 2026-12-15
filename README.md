@@ -45,6 +45,11 @@ dotfiles/
 │   ├── _home/
 │   │   ├── commons/
 │   │   │   ├── programs/
+│   │   │   │   ├── blender/
+│   │   │   │   │   ├── __pycache__/
+│   │   │   │   │   │   └── mode_header_color.cpython-314.pyc
+│   │   │   │   │   ├── default.nix
+│   │   │   │   │   └── mode_header_color.py
 │   │   │   │   ├── dev/
 │   │   │   │   │   ├── nix/
 │   │   │   │   │   │   ├── default.nix
@@ -226,6 +231,7 @@ Programs with their own dedicated Nix config
 
 <!-- readme-gen:programs:start -->
 **Programs**
+- blender
 - direnv
 - fastfetch
 - ghostty

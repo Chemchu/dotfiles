@@ -38,7 +38,6 @@
     pciutils
     lmms
     pavucontrol
-    blender
   ];
 
   home.file = {
