@@ -2,12 +2,15 @@ import bpy
 from bpy.app.handlers import persistent
 
 MODE_COLORS = {
-    'OBJECT': (0.22, 0.22, 0.22, 1.0),
-    'EDIT': (0.28, 0.20, 0.20, 1.0),
-    'SCULPT': (0.18, 0.24, 0.28, 1.0),
-    'POSE': (0.20, 0.26, 0.22, 1.0),
-    'WEIGHT_PAINT': (0.25, 0.20, 0.28, 1.0),
-    'TEXTURE_PAINT': (0.26, 0.24, 0.18, 1.0),
+    'OBJECT': (0.24, 0.24, 0.24, 1.0),
+    'EDIT': (0.76, 0.30, 0.02, 1.0),
+    'SCULPT': (0.10, 0.34, 0.62, 1.0),
+    'SCULPT_CURVES': (0.10, 0.34, 0.62, 1.0),
+    'POSE': (0.14, 0.46, 0.20, 1.0),
+    'WEIGHT_PAINT': (0.42, 0.14, 0.58, 1.0),
+    'VERTEX_PAINT': (0.66, 0.18, 0.46, 1.0),
+    'TEXTURE_PAINT': (0.62, 0.44, 0.06, 1.0),
+    'PARTICLE_EDIT': (0.08, 0.46, 0.46, 1.0),
 }
 
 _owner = object()
