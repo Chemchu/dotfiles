@@ -38,6 +38,7 @@
     pciutils
     lmms
     pavucontrol
+    usbutils
   ];
 
   home.file = {
