@@ -80,6 +80,8 @@ dotfiles/
 │   │   │   │   │   └── default.nix
 │   │   │   │   ├── llama-cpp/
 │   │   │   │   │   └── default.nix
+│   │   │   │   ├── luciole/
+│   │   │   │   │   └── default.nix
 │   │   │   │   ├── mouse/
 │   │   │   │   │   └── default.nix
 │   │   │   │   ├── nvf/
@@ -217,6 +219,7 @@ actual flake and repo contents — see
 | home-manager | github:nix-community/home-manager | default branch @ 0b24159 |
 | import-tree | github:vic/import-tree | default branch @ eb1b52e |
 | llama-cpp-src | github:PrismML-Eng/llama.cpp | default branch @ cefef7c |
+| luciole | github:noctalia-dev/luciole | default branch @ 189bbed |
 | nixpkgs | github:nixos/nixpkgs | nixos-unstable @ a349d4b |
 | nvim | local path (`./nvim`) | - |
 | rust-overlay | github:oxalica/rust-overlay | default branch @ 4e81a34 |
@@ -238,6 +241,7 @@ Programs with their own dedicated Nix config
 - git
 - heroic_games
 - llama-cpp
+- luciole
 - mouse
 - nvf
 - obs
@@ -268,7 +272,7 @@ Every package actually resolved onto `gus`'s home-manager profile, straight from
 evaluating the flake — this list can't drift out of sync with reality:
 
 <!-- readme-gen:packages:start -->
-`alejandra`, `alsa-lib`, `arduino-cli`, `arduino-language-server`, `aseprite`, `bacon`, `bat`, `bind`, `blender`, `bottom`, `btop`, `bun`, `clang-wrapper`, `claude-code`, `cmake`, `devenv`, `direnv`, `discord`, `dnslookup`, `du-dust`, `dua`, `dysk`, `everforest-cursors`, `eza`, `fastfetch`, `fd`, `feh`, `ffmpeg`, `flyctl`, `fzf`, `gamescope`, `gcc-arm-embedded`, `ghostty`, `gnumake`, `heroic`, `htop`, `jq`, `libx11`, `libxcursor`, `libxi`, `libxkbcommon`, `libxrandr`, `lm-sensors`, `lmms`, `lsof`, `luarocks-packages-updater`, `mangohud`, `mpv-with-scripts`, `ncdu`, `nix-init`, `nix-output-monitor`, `nix-tree`, `nix-update`, `nix-zsh-completions`, `nixpkgs-review`, `nixpkgs-review-tmux`, `nmap`, `nodejs`, `nvf-reference-manpage`, `nvf-with-helpers`, `oh-my-zsh`, `opencode`, `openconnect`, `pavucontrol`, `pciutils`, `pkg-config-wrapper`, `procs`, `psmisc`, `python3`, `random-mouse`, `ripgrep`, `shaderc`, `shared-mime-info`, `spotify`, `sshfs-fuse`, `statix`, `steam`, `stlink`, `systemd-minimal-libs`, `tauri`, `tcpdump`, `thc-hydra`, `tlrc`, `unzip`, `uutils-coreutils`, `vim-plugins-updater`, `vulkan-loader`, `wayland`, `wl-clipboard`, `wrapped-obs-studio-33.0.3`, `yazi`, `zellij`, `zoxide`, `zsh`
+`alejandra`, `alsa-lib`, `arduino-cli`, `arduino-language-server`, `aseprite`, `bacon`, `bat`, `bind`, `blender`, `bottom`, `btop`, `bun`, `clang-wrapper`, `claude-code`, `cmake`, `devenv`, `direnv`, `discord`, `dnslookup`, `du-dust`, `dua`, `dysk`, `everforest-cursors`, `eza`, `fastfetch`, `fd`, `feh`, `ffmpeg`, `flyctl`, `fzf`, `gamescope`, `gcc-arm-embedded`, `ghostty`, `gnumake`, `heroic`, `htop`, `jq`, `libx11`, `libxcursor`, `libxi`, `libxkbcommon`, `libxrandr`, `lm-sensors`, `lmms`, `lsof`, `luarocks-packages-updater`, `luciole`, `mangohud`, `mpv-with-scripts`, `ncdu`, `nix-init`, `nix-output-monitor`, `nix-tree`, `nix-update`, `nix-zsh-completions`, `nixpkgs-review`, `nixpkgs-review-tmux`, `nmap`, `nodejs`, `nvf-reference-manpage`, `nvf-with-helpers`, `oh-my-zsh`, `opencode`, `openconnect`, `pavucontrol`, `pciutils`, `pkg-config-wrapper`, `procs`, `psmisc`, `python3`, `random-mouse`, `ripgrep`, `shaderc`, `shared-mime-info`, `spotify`, `sshfs-fuse`, `statix`, `steam`, `stlink`, `systemd-minimal-libs`, `tauri`, `tcpdump`, `thc-hydra`, `tlrc`, `unzip`, `uutils-coreutils`, `vim-plugins-updater`, `vulkan-loader`, `wayland`, `wl-clipboard`, `wrapped-obs-studio-33.0.3`, `yazi`, `zellij`, `zoxide`, `zsh`
 <!-- readme-gen:packages:end -->
 
 ---

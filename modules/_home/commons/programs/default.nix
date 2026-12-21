@@ -15,6 +15,7 @@
     ./zellij
     ./oxide
     ./zsh
+    ./luciole
   ];
 
   programs = {

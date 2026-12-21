@@ -26,6 +26,7 @@
       url = "github:PrismML-Eng/llama.cpp";
       flake = false;
     };
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
   outputs = inputs:
