@@ -115,12 +115,6 @@
         },
         {
             "type": "command",
-            "key": "{$2}{#31}󰟓  Go              ",
-            "text": "go version | cut -d' ' -f3",
-            "format": "go {~2}"
-        },
-        {
-            "type": "command",
             "key": "{$2}{#31}  Zig             ",
             "text": "zig version",
             "format": "zig {}"
