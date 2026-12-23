@@ -216,15 +216,15 @@ actual flake and repo contents — see
 | --- | --- | --- |
 | devshell | github:numtide/devshell | default branch @ 9e29c63 |
 | flake-parts | github:hercules-ci/flake-parts | default branch @ 63bf28d |
-| home-manager | github:nix-community/home-manager | default branch @ 0b24159 |
+| home-manager | github:nix-community/home-manager | default branch @ 2bceff1 |
 | import-tree | github:vic/import-tree | default branch @ eb1b52e |
-| llama-cpp-src | github:PrismML-Eng/llama.cpp | default branch @ cefef7c |
-| luciole | github:noctalia-dev/luciole | default branch @ 189bbed |
-| nixpkgs | github:nixos/nixpkgs | nixos-unstable @ a349d4b |
+| llama-cpp-src | github:PrismML-Eng/llama.cpp | default branch @ d9963a7 |
+| luciole | github:noctalia-dev/luciole | default branch @ d8b60e8 |
+| nixpkgs | github:nixos/nixpkgs | nixos-unstable @ 23bf328 |
 | nvim | local path (`./nvim`) | - |
-| rust-overlay | github:oxalica/rust-overlay | default branch @ 4e81a34 |
-| wrapper-modules | github:BirdeeHub/nix-wrapper-modules | default branch @ 04fdf55 |
-| zen-browser | github:youwen5/zen-browser-flake | default branch @ a2f628a |
+| rust-overlay | github:oxalica/rust-overlay | default branch @ cbb147b |
+| wrapper-modules | github:BirdeeHub/nix-wrapper-modules | default branch @ fc3e657 |
+| zen-browser | github:youwen5/zen-browser-flake | default branch @ 6a7cc4f |
 <!-- readme-gen:inputs:end -->
 
 ### Home Manager modules
